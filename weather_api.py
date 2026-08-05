@@ -8,3 +8,6 @@ def weather(city):
 
 def aqi(lat,lon):
     return requests.get(f"{BASE}/air_pollution",params={"lat":lat,"lon":lon,"appid":API_KEY}).json()
+    
+def forecast(city):
+    return requests.get(f"{BASE}/forecast",params={"q": city,"appid": API_KEY,"units": "metric"}).json()
