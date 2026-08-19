@@ -19,14 +19,14 @@ st.set_page_config(page_title="Weather Prediction App", layout="wide")
 
 st.title("🌦 Weather Prediction App")
 
-city = st.text_input("Enter City", "Hyderabad")
+area = st.text_input("Enter Area or City", "karimnagar")
 
 if st.button("Get Weather"):
 
-    data = weather(city)
+    data = weather(area)
 
     if str(data.get("cod")) != "200":
-        st.error("❌ City not found")
+        st.error("❌Area or City not found")
 
     else:
 
@@ -89,7 +89,7 @@ if st.button("Get Weather"):
             st.error("🟣 Very Poor Air Quality. Stay indoors whenever possible.")
 
         # Forecast
-        forecast_data = forecast(city)
+        forecast_data = forecast(area)
 
         times = []
         temps = []
