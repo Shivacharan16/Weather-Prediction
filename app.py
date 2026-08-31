@@ -17,7 +17,7 @@ def get_aqi_info(aqi):
         return "🟣 Very Poor", "Stay indoors whenever possible."
 st.set_page_config(page_title="Weather Prediction App", layout="wide")
 
-st.title("🌦 Weather Prediction App")
+st.title("🌧️ Weather Prediction App")
 
 area = st.text_input("Enter Area or City", "karimnagar")
 
